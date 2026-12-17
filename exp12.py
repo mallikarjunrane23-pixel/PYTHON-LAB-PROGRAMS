@@ -1,0 +1,17 @@
+
+
+sentence = input("Enter a sentence: " )
+substring = input("Enter a substring: ")
+print("a. Ends with substring:", sentence.endswith(substring))
+substring2 = input("Enter another substring: ")
+print("b. Ends with substring:", sentence.endswith(substring2))
+word = input("Enter a word to search: ")
+print("c. Word exists:", word in sentence)
+str1 = input("Enter first string: ")
+str2 = input("Enter second string: ")
+print("d. Strings are equal:", str1 == str2)
+old_word = input("Enter the word to replace: ")
+new_word = input("Enter the new word: ")
+modified_sentence = sentence.replace(old_word, new_word)
+print(f"f. Original sentence: {sentence}")
+print(f"   Modified sentence: {modified_sentence}")
